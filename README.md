@@ -28,23 +28,31 @@ Her özellik paneldeki dişliden tek tek açılıp kapatılır. Kapalı özellik
 | Koyu görünüm, uyanık tutma, Wi-Fi durumu | Üst şeritte küçük düğmeler |
 | Gemini kullanımı | Google'ın `agy` programı kuruluysa kalan kotayı gösterir |
 
-## Gereksinimler
+## İndir ve kur
 
-- Apple Silicon işlemcili (M1 ve sonrası), ekranında çentik olan bir MacBook
-- macOS 14 ya da sonrası
-- Derlemek için Xcode ya da Xcode komut satırı araçları (`xcode-select --install`)
+**[MacOS-Centik.dmg dosyasını indirin](https://github.com/akyworks/MacOS-Centik/releases/latest/download/MacOS-Centik.dmg)**
 
-## Kurulum
+1. İnen dosyayı açın, **MacOS Çentik** simgesini yanındaki **Applications** (Uygulamalar) klasörüne sürükleyin.
+2. Uygulamalar klasöründen MacOS Çentik'i açın. Mac, internetten indirildiğini söylerse **Aç** deyin.
+3. Fareyi ekranın üstündeki çentiğe götürün; panel açılır. Dişliden istediğiniz özellikleri seçin.
 
-Hazır uygulama dosyası yoktur, kaynak koddan derlenir:
+Uygulama Dock'ta görünmez, bu normaldir. Kapatmak için paneldeki dişliye, sonra **Çentik'ten çık** düğmesine basın. Mac'le birlikte açılmasını isterseniz aynı sayfadaki **Mac açılınca başlat** anahtarını açın.
+
+**Gerekenler:** M1 ya da daha yeni işlemcili, ekranında çentik olan bir MacBook ve macOS 14 ya da sonrası. Intel işlemcili ya da çentiksiz Mac'lerde çalışmaz.
+
+**Güncelleme:** Uygulama kendini güncellemez. Yeni sürümü [Sürümler](https://github.com/akyworks/MacOS-Centik/releases) sayfasından indirip eskisinin üzerine kopyalayın.
+
+**Kaldırma:** Uygulamadan çıkın ve Uygulamalar klasöründen Çöp Sepeti'ne taşıyın.
+
+## Kaynak koddan derleme
+
+Xcode ya da Xcode komut satırı araçları gerekir (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/akyworks/MacOS-Centik.git
 cd MacOS-Centik
 ./derle.sh --kur
 ```
-
-Uygulama `/Applications/MacOS Çentik.app` olarak kurulur. Dock'ta görünmez; ayarları ve çıkış düğmesi paneldeki dişlidedir.
 
 ## Gizlilik
 

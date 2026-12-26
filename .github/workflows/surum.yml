@@ -1,0 +1,15 @@
+# v… etiketi gönderilince sürüm sayfasını açar. İmzalı ve onaylı DMG ardından elle eklenir (dagitim/dmg.sh --onay).
+name: Sürüm
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  surum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release create "$GITHUB_REF_NAME" --title "MacOS Çentik ${GITHUB_REF_NAME#v}" --notes-file dagitim/surum-notu.md
+        env:
+          GH_TOKEN: ${{ github.token }}
