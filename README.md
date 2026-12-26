@@ -2,7 +2,7 @@
 
 MacBook'un ekranındaki çentiği işe yarar hale getiren küçük bir Mac uygulaması. Fareyi çentiğe götürdüğünüzde bir panel açılır, çekince kapanır. Swift ile yazılmıştır, dış kütüphane kullanmaz.
 
-![MacOS Çentik paneli](gorseller/panel.png)
+![Fare çentiğe gidince panel açılıyor, dişliden özellikler seçiliyor](gorseller/tanitim.webp)
 
 ## Özellikler
 
@@ -27,6 +27,8 @@ Her özellik paneldeki dişliden tek tek açılıp kapatılır. Kapalı özellik
 | Mikrofon düğmesi | Varsayılan mikrofonu kapatır ve açar |
 | Koyu görünüm, uyanık tutma, Wi-Fi durumu | Üst şeritte küçük düğmeler |
 | Gemini kullanımı | Google'ın `agy` programı kuruluysa kalan kotayı gösterir |
+
+![MacOS Çentik paneli](gorseller/panel.png)
 
 ## İndir ve kur
 
